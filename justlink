@@ -1,0 +1,8 @@
+[links]
+project = "https://github.com/greygoody/justlink"
+readme = "./README.md"
+license = "./LICENSE"
+engineering = "./AGENTS.md"
+commands = "./justfile"
+issues = "https://github.com/greygoody/justlink/issues"
+changes = "https://github.com/greygoody/justlink/pulls"
